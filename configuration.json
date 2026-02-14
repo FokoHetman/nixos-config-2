@@ -1,7 +1,7 @@
 {
   "environment": {
-    "systemPackages": ["hello", "neovim"],
-  }
+    "systemPackages": ["hello", "neovim"]
+  },
   "boot": {
     "loader": {
       "grub": {
@@ -16,5 +16,27 @@
       }
     },
     "supportedFilesystems": ["ntfs"]
+  },
+  "networking": {
+    "hostName": "unholypc",
+    "wireless": {
+      "enable": true
+    }
+  },
+  "users": {
+    "users": {
+      "antichrist": {
+        "hashedPassword": "",
+        "isNormalUser": true,
+        "extraGroups": [ "wheel", "dialout", "firejail", "tty", "wireshark" ]
+      }
+    }
+  },
+  "nixpkgs": {
+    "hostPlatform": "x86_64-linux",
+    "config": {
+      "allowUnfree": true,
+      "cudaSupport": true
+    }
   }
 }
