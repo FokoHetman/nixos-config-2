@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "systemPackages": ["hello", "neovim"],
+  }
+  "boot": {
+    "loader": {
+      "grub": {
+        "enable": true,
+        "useOSProber":  true,
+        "device": "nodev",
+        "efiSupport": true
+      },
+      "efi": {
+        "canTouchEfiVariables": true,
+        "efiSysMountPoint": "/boot"
+      }
+    },
+    "supportedFilesystems": ["ntfs"]
+  }
+}
